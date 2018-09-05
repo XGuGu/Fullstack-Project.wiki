@@ -151,3 +151,83 @@ Welcome to the Fullstack-Project wiki!
 <ul>
 </ul>
 
+## `follows`
+<table>
+  <thead>
+    <tr>
+      <th>Column</th>
+      <th>Data Type</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>id</td>
+      <td>integer</td>
+      <td>not null, primary key</td>
+    </tr>
+    <tr>
+      <td>follower_id</td>
+      <td>integer</td>
+      <td>not null</td>
+    </tr>
+    <tr>
+      <td>followee_id</td>
+      <td>integer</td>
+      <td>not null</td>
+    </tr>
+    <tr>
+      <td>created_at</td>
+      <td>datetime</td>
+      <td>not null</td>
+    </tr>
+    <tr>
+      <td>updated_at</td>
+      <td>string</td>
+      <td>not null</td>
+    </tr>
+  </tbody>
+</table>
+<ul>
+</ul>
+
+## `likes`
+<table>
+  <thead>
+    <tr>
+      <th>Column</th>
+      <th>Data Type</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>id</td>
+      <td>integer</td>
+      <td>not null, primary key</td>
+    </tr>
+    <tr>
+      <td>liker_id</td>
+      <td>integer</td>
+      <td>not null</td>
+    </tr>
+    <tr>
+      <td>pin_id</td>
+      <td>integer</td>
+      <td>not null</td>
+    </tr>
+    <tr>
+      <td>created_at</td>
+      <td>datetime</td>
+      <td>not null</td>
+    </tr>
+    <tr>
+      <td>updated_at</td>
+      <td>string</td>
+      <td>not null</td>
+    </tr>
+  </tbody>
+</table>
+<ul>
+</ul>
+
