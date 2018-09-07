@@ -1,7 +1,7 @@
 Welcome to the Fullstack-Project wiki!
 
 [Routes](https://github.com/XGuGu/Fullstack-Project/wiki/routes)
-[schema](https://github.com/XGuGu/Fullstack-Project/wiki/_new)
+
 # Schema
 
 ## Database Schema 
