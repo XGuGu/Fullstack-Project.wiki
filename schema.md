@@ -23,7 +23,7 @@
       <td>not null</td>
     </tr>
     <tr>
-      <td>email</td>
+      <td>img_url</td>
       <td>string</td>
       <td>not null, unique</td>
     </tr>
