@@ -94,16 +94,6 @@ Welcome to the Fullstack-Project wiki!
       <td>not null, foreign key</td>
     </tr>
     <tr>
-      <td>board_id</td>
-      <td>integer</td>
-      <td>foreign key</td>
-    </tr>
-    <tr>
-      <td>comment_id</td>
-      <td>integer</td>
-      <td>foreign key</td>
-    </tr>
-    <tr>
       <td>created_at</td>
       <td>datetime</td>
       <td>not null</td>
@@ -140,6 +130,46 @@ Welcome to the Fullstack-Project wiki!
     </tr>
     <tr>
       <td>user_id</td>
+      <td>integer</td>
+      <td>not null, foreign key</td>
+    </tr>
+    <tr>
+      <td>created_at</td>
+      <td>datetime</td>
+      <td>not null</td>
+    </tr>
+    <tr>
+      <td>updated_at</td>
+      <td>string</td>
+      <td>not null</td>
+    </tr>
+  </tbody>
+</table>
+<ul>
+</ul>
+
+## `pinandboard`
+<table>
+  <thead>
+    <tr>
+      <th>Column</th>
+      <th>Data Type</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>id</td>
+      <td>integer</td>
+      <td>not null, primary key</td>
+    </tr>
+    <tr>
+      <td>board_id</td>
+      <td>integer</td>
+      <td>not null</td>
+    </tr>
+    <tr>
+      <td>pin_id</td>
       <td>integer</td>
       <td>not null, foreign key</td>
     </tr>
