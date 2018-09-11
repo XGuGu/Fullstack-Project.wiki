@@ -49,10 +49,6 @@
     </tr>
   </tbody>
 </table>
-<ul>
-  <li>index on email, unique: true</li>
-  <li>index on session_token, unique: true</li>
-</ul>
 
 ## `pins`
 <table>
